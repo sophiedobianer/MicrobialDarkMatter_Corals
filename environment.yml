@@ -1,0 +1,6 @@
+name: its2_prep
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - cutadapt

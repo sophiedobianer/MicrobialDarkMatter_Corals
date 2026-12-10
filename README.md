@@ -8,8 +8,8 @@ from reef-building corals with one common pipeline, so that symbiont communities
 ```
 ├── README.md
 ├── environment/          conda environment files (its2_prep, dada2)
-├── studies_by_primerset.tsv    study table: primers, file suffixes, paths
 ├── 01_preprocessing/     SLURM scripts: input checks, cutadapt, status report, summary table
+│   └──studies_by_primerset.tsv    study table: primers, file suffixes, paths
 ├── 02_dada2/             R scripts for DADA2 
 ├── 03_analysis/          downstream analysis in R
 └── docs/                 notes, decisions per study
